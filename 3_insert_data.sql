@@ -1,0 +1,77 @@
+-- 3) Insert base data
+USE video_games_eda;
+
+INSERT INTO regions (region_name) VALUES ('Japan');
+INSERT INTO regions (region_name) VALUES ('Europe/PAL');
+INSERT INTO regions (region_name) VALUES ('North America');
+
+INSERT INTO developers (developer_name, description) VALUES ('Eutechnyx', 'Desarrollador con datos cargados desde el EDA.');
+INSERT INTO developers (developer_name) VALUES ('Black Ops Entertainment');
+INSERT INTO developers (developer_name) VALUES ('Game Stage');
+INSERT INTO developers (developer_name) VALUES ('FPS');
+INSERT INTO developers (developer_name) VALUES ('Backbone Entertainment');
+INSERT INTO developers (developer_name) VALUES ('Sound Technology');
+INSERT INTO developers (developer_name) VALUES ('Crystal Dynamics');
+INSERT INTO developers (developer_name) VALUES ('Visit');
+INSERT INTO developers (developer_name) VALUES ('Sony Interactive Studios America');
+
+INSERT INTO publishers (publisher_name) VALUES ('EA Games and MGM Interactive');
+INSERT INTO publishers (publisher_name) VALUES ('Electronic Arts and MGM Interactive');
+INSERT INTO publishers (publisher_name) VALUES ('D3Publisher');
+INSERT INTO publishers (publisher_name) VALUES ('FPS');
+INSERT INTO publishers (publisher_name) VALUES ('Eidos Interactive');
+INSERT INTO publishers (publisher_name) VALUES ('Sound Technology');
+INSERT INTO publishers (publisher_name) VALUES ('Visit');
+INSERT INTO publishers (publisher_name) VALUES ('SCEANA, SCEEPAL, SCEIJP');
+
+INSERT INTO games (title, developer_id, publisher_id, notes) VALUES ('007 Racing', 1, 1, 'Dato de prueba con acentos: acción, región y español.');
+INSERT INTO games (title, developer_id, publisher_id) VALUES ('007: The World Is Not Enough', 2, 1);
+INSERT INTO games (title, developer_id, publisher_id) VALUES ('007: Tomorrow Never Dies', 2, 2);
+INSERT INTO games (title, developer_id, publisher_id) VALUES ('1-Jikan de Wakaru Kabushiki Toushi', 3, 3);
+INSERT INTO games (title, developer_id, publisher_id) VALUES ('100 Manyen Quiz Hunter', 4, 4);
+INSERT INTO games (title, developer_id, publisher_id) VALUES ('101 Dalmatians II: Patch''s London Adventure', 5, 5);
+INSERT INTO games (title, developer_id, publisher_id) VALUES ('10101: Will the Starship', 6, 6);
+INSERT INTO games (title, developer_id, publisher_id) VALUES ('102 Dalmatians: Puppies to the Rescue', 7, 5);
+INSERT INTO games (title, developer_id, publisher_id) VALUES ('19:03 Ueno-hatsu Yakou Ressha', 8, 7);
+INSERT INTO games (title, developer_id, publisher_id) VALUES ('1Xtreme•ESPN Extreme Games', 9, 8);
+
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (1, 1, NULL, 'Unreleased', 0);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (1, 2, '2000-12-15 00:00:00', 'Released', 1);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (1, 3, '2000-11-20 00:00:00', 'Released', 1);
+INSERT INTO game_sources (game_id, ref_code, source_note) VALUES (1, NULL, 'Registro base importado desde el CSV.');
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (2, 1, NULL, 'Unreleased', 0);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (2, 2, '2000-11-17 00:00:00', 'Released', 1);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (2, 3, '2000-11-08 00:00:00', 'Released', 1);
+INSERT INTO game_sources (game_id, ref_code, source_note) VALUES (2, '[1]', 'Registro base importado desde el CSV.');
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (3, 1, '2000-02-10 00:00:00', 'Released', 1);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (3, 2, '1999-11-25 00:00:00', 'Released', 1);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (3, 3, '1999-11-16 00:00:00', 'Released', 1);
+INSERT INTO game_sources (game_id, ref_code, source_note) VALUES (3, NULL, 'Registro base importado desde el CSV.');
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (4, 1, '2001-07-26 00:00:00', 'Released', 1);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (4, 2, NULL, 'Unreleased', 0);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (4, 3, NULL, 'Unreleased', 0);
+INSERT INTO game_sources (game_id, ref_code, source_note) VALUES (4, NULL, 'Registro base importado desde el CSV.');
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (5, 1, '1998-12-23 00:00:00', 'Released', 1);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (5, 2, NULL, 'Unreleased', 0);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (5, 3, NULL, 'Unreleased', 0);
+INSERT INTO game_sources (game_id, ref_code, source_note) VALUES (5, '[2]', 'Registro base importado desde el CSV.');
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (6, 1, NULL, 'Unreleased', 0);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (6, 2, NULL, 'Unreleased', 0);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (6, 3, '2003-10-14 00:00:00', 'Released', 1);
+INSERT INTO game_sources (game_id, ref_code, source_note) VALUES (6, NULL, 'Registro base importado desde el CSV.');
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (7, 1, '1997-11-06 00:00:00', 'Released', 1);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (7, 2, NULL, 'Unreleased', 0);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (7, 3, NULL, 'Unreleased', 0);
+INSERT INTO game_sources (game_id, ref_code, source_note) VALUES (7, NULL, 'Registro base importado desde el CSV.');
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (8, 1, NULL, 'Unreleased', 0);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (8, 2, '2000-12-20 00:00:00', 'Released', 1);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (8, 3, '2000-11-15 00:00:00', 'Released', 1);
+INSERT INTO game_sources (game_id, ref_code, source_note) VALUES (8, NULL, 'Registro base importado desde el CSV.');
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (9, 1, '1999-03-04 00:00:00', 'Released', 1);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (9, 2, NULL, 'Unreleased', 0);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (9, 3, NULL, 'Unreleased', 0);
+INSERT INTO game_sources (game_id, ref_code, source_note) VALUES (9, NULL, 'Registro base importado desde el CSV.');
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (10, 1, '1996-05-24 00:00:00', 'Released', 1);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (10, 2, '1995-12-01 00:00:00', 'Released', 1);
+INSERT INTO game_releases (game_id, region_id, release_datetime, release_status, is_released) VALUES (10, 3, '1995-09-09 00:00:00', 'Released', 1);
+INSERT INTO game_sources (game_id, ref_code, source_note) VALUES (10, NULL, 'Registro base importado desde el CSV.');
